@@ -1,0 +1,6 @@
+"HOME PAGE" 
+" there we see some  different type products "
+"we see some recommended products "
+"we see some offers "
+"soeme new arrivals "
+"and many more "
