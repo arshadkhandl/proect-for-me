@@ -1,0 +1,8 @@
+"In product page we see the details of the product "
+"we see the price of the product "
+"we see the reviews of the product "
+"we see the ratings of the product "
+"we see the related products "
+"we see the add to cart button "
+"we see the buy now button "
+"we see the product images "
