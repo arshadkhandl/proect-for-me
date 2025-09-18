@@ -7,3 +7,9 @@
 "many thingds to explore "
 "nuoncoendcxojnwo"
 "nwesacienwsaic"
+"gniernvwndfuocnew"
+"nwecnwoeicnwoeicnwo"   
+"nwecnwoeicnwoeicnwo"
+
+"nwecnwoeicnwoeicnwo"
+"nwecnwoeicnwoeicnwo"
